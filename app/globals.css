@@ -115,7 +115,7 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
-@font-face {
+/* @font-face {
   font-family: "Nocturn";
   src: url("/fonts/Nocturn-Regular.woff2") format("woff2");
   font-weight: 400;
@@ -134,7 +134,7 @@
   src: url("/fonts/Nocturn-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
-}
+} */
 @layer base {
   * {
     @apply border-border outline-ring/50;

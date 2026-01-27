@@ -1,6 +1,6 @@
 import "./globals.css";
 import  {Footer} from "../components/foot"
-import {Nocturn} from "../app/fonts"
+import {Nocturn} from "./fonts"
 import { Doto, Mulish, Roboto } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { Toaster } from "@/components/ui/sonner";
