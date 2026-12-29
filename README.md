@@ -6,6 +6,8 @@ A browser-local educational multi-chain wallet built with Next.js and TypeScript
 
 [**Try KazWallet**](https://kaz-wallet.vercel.app/) · [Report an issue](https://github.com/kazo-ai/kaz-wallet/issues)
 
+[![KazWallet home, original design restored](docs/wallet-home.jpg)](https://kaz-wallet.vercel.app/)
+
 > **Educational use only.** KazWallet is not independently audited or a production wallet. Never enter a recovery phrase connected to real funds, and never send assets to a test account generated here.
 
 ## Features
@@ -19,6 +21,10 @@ A browser-local educational multi-chain wallet built with Next.js and TypeScript
 - Browser-local session: no network RPC calls or server-side key handling.
 
 Transaction signing, transfers, live balances and custody are **not implemented**.
+
+### Recovery preview
+
+![Empty Ethereum recovery form, no secrets displayed](docs/wallet-recovery.jpg)
 
 ## How key derivation works
 
