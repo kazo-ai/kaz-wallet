@@ -1,21 +1,15 @@
 import "./globals.css";
+import "./kaz.css";
 import { Nocturn } from "./fonts";
 import { ThemeProvider } from "next-themes";
 import { Toaster } from "@/components/ui/sonner";
-import { Footer } from "@/components/foot";
 export const metadata = {
-  title: "Kaz Wallet",
-  description: "An educational, browser-local Solana and Ethereum key derivation tool.",
-  icons: { icon: "/favicon.ico" },
+  metadataBase:new URL("https://kaz-wallet.vercel.app"),
+  title: "Kaz Wallet | Your crypto world, in one orbit",
+  description: "Explore the Kaz Wallet frontend concept with sample portfolio, swaps, activity and local test key derivation.",
+  icons:{icon:"/favicon.ico"},
+  openGraph:{title:"Kaz Wallet",description:"An interactive educational wallet concept. No real funds or transactions.",images:["/kaz-orbit-hero.jpg"]},
 };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className="scroll-smooth" suppressHydrationWarning>
-    <body className={Nocturn.className}>
-      <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-        <Toaster/>
-        {children}
-        <Footer/>
-      </ThemeProvider>
-    </body>
-  </html>;
+export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){
+ return <html lang="en" suppressHydrationWarning><body className={Nocturn.className}><ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange><Toaster/>{children}</ThemeProvider></body></html>;
 }

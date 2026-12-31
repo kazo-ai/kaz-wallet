@@ -1,30 +1,37 @@
 # KazWallet
 
-**Multi-chain key derivation, built for learning.**
+**Your crypto world, in one orbit.**
 
-A browser-local educational multi-chain wallet built with Next.js and TypeScript. Explore how a BIP-39 recovery phrase deterministically derives Solana (Ed25519) and Ethereum (secp256k1) accounts, without connecting to a network or sending funds.
+An interactive, browser-local educational wallet concept for Solana and Ethereum. Kaz brings together an animated product tour, a sample portfolio playground and the existing local test-account derivation lab.
 
-[**Try KazWallet**](https://kaz-wallet.vercel.app/) · [Report an issue](https://github.com/kazo-ai/kaz-wallet/issues)
+[Live site](https://kaz-wallet.vercel.app/) · [Try the playground](https://kaz-wallet.vercel.app/wallet) · [Test key lab](https://kaz-wallet.vercel.app/keys)
 
-[![KazWallet home, original design restored](docs/wallet-home.jpg)](https://kaz-wallet.vercel.app/)
+[![KazWallet original orbital concept artwork](public/kaz-orbit-hero.jpg)](https://kaz-wallet.vercel.app/)
 
-> **Educational use only.** KazWallet is not independently audited or a production wallet. Never enter a recovery phrase connected to real funds, and never send assets to a test account generated here.
+> **Educational use only.** KazWallet is not independently audited or a production wallet. Never use a recovery phrase connected to real funds, and never send assets to a generated test account.
 
-## Features
+## Explore the concept
+
+| Experience | What it does |
+| --- | --- |
+| Animated landing page | Four scroll-driven chapters and interactive navigation |
+| Portfolio | Fictional holdings, sample charts, allocation and masked balances |
+| Discover | Search fictional sample assets, select a watchlist |
+| Swap, send, receive and buy | Frontend-only previews with fixed illustrative rates |
+| Activity | Filter and inspect fictional transaction history |
+| Collectibles | Browse original abstract artwork, not NFTs |
+| Settings | Theme controls and resettable, in-memory demo preferences |
+| Local test key lab | Generate/recover disposable BIP-39 phrases and derive test accounts |
+
+**Every playground balance, asset price, receipt and activity event is fictional.** No live market data, connection to a blockchain, transaction signing, payments or actual transfers are implemented.
+
+### Test key lab
 
 - Generate or recover a **test** BIP-39 mnemonic, with checksum validation.
-- Derive successive Solana accounts from the historical path `m/44'/501'/index'/0'`.
-- Derive checksummed Ethereum addresses using BIP-32 and the indexed BIP-44 path `m/44'/60'/0'/0/index`.
-- Switch networks, manage independently indexed wallets, and remove accounts without reusing their indexes.
-- Copy public addresses, reveal private material explicitly, and reset the session.
-- Dark and light themes, responsive setup and reduced-motion support.
-- Browser-local session: no network RPC calls or server-side key handling.
-
-Transaction signing, transfers, live balances and custody are **not implemented**.
-
-### Recovery preview
-
-![Empty Ethereum recovery form, no secrets displayed](docs/wallet-recovery.jpg)
+- Derive Solana accounts via the preserved historical path `m/44'/501'/index'/0'`.
+- Derive checksummed Ethereum addresses using the indexed path `m/44'/60'/0'/0/index`.
+- Switch chains, manage independent account indexes, copy public addresses and explicitly reveal disposable key material when needed.
+- Keys are derived in the browser and not deliberately persisted.
 
 ## How key derivation works
 
@@ -41,7 +48,7 @@ The original Solana path is retained for consistency. Ethereum uses the common i
 | --- | --- |
 | Framework | Next.js, React, TypeScript |
 | Cryptography | BIP-39, ed25519-hd-key, @solana/web3.js, bs58, @noble/curves, @noble/hashes |
-| UI | CSS, local Nocturn typography, Lucide icons |
+| UI | Framer Motion, Tailwind CSS, Radix UI, local Nocturn typography, Lucide icons |
 | Hosting | Vercel |
 
 ## Local development
@@ -66,11 +73,14 @@ npm start       # serve the production build
 ## Source layout
 
 ```text
-app/                          Page, layout, styling
+app/                          Landing, playground, key lab, styling
+components/kaz-landing.tsx    Scroll-driven product tour
+components/kaz-playground.tsx Interactive fictional wallet UI
+components/kaz-shared.tsx     Shared navigation and visual primitives
 components/walletgenerator.tsx Guided setup and derived-account UI
 lib/wallet.ts                 Mnemonic and multi-chain derivation
 tests/wallet.test.mjs         Public test fixture and unit tests
-docs/                         Safe screenshots
+public/kaz-orbit-hero.jpg     Original concept artwork
 ```
 
 ## Safety and verification
