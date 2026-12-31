@@ -75,7 +75,7 @@ export default function KazLanding(){
        <div className="hero-shade"/>
        <motion.div className="hero-content" initial={reduced?false:{opacity:0,y:25}} animate={{opacity:1,y:0}} transition={{duration:.85,ease:easing}}>
          <span className="hero-status"><span className="pulse-dot"/> WALLET CONCEPT · V1</span>
-         <h1>Your crypto<br/>world, in<br/><em>one orbit.</em></h1>
+         <h1>Your crypto <br/>world, in <br/><em>one orbit.</em></h1>
          <p>Explore a new way to experience multi-chain wallets, from portfolio previews to token swaps and local test accounts.</p>
          <div className="hero-actions"><Link href="/wallet" className="kaz-button hero-primary">Explore wallet <ArrowUpRight size={21}/></Link><Link href="/keys" className="hero-secondary">Test key lab <ChevronRight size={18}/></Link></div>
          <div className="hero-safety"><ShieldCheck size={16}/> Educational demo. No real funds or trades.</div>

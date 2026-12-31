@@ -28,3 +28,10 @@
 @media(max-height:710px) and (max-width:760px){.story-scroll{height:auto}.story-pin{height:auto;min-height:640px;position:relative;top:auto}.story-content{padding:13px 0}.story-visual{min-height:340px}.kaz-hero{height:690px}}
 @media(max-width:365px){.kaz-header{padding-inline:9px}.kaz-brand{font-size:24px}.hero-content{padding-inline:19px}.hero-content h1{font-size:47px}.story-tabs button svg{display:none}.story-count{display:none}.story-front-card{width:88%}.network-strip>div{gap:10px}.hero-actions{gap:10px}.dashboard-heading .dash-secondary{max-width:100px;white-space:normal}.dash-event{gap:6px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){.kaz-site *,.kaz-site *:before,.kaz-site *:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.story-scroll{height:auto!important}.story-pin{position:relative;top:auto;height:auto;min-height:570px}.story-visual{min-height:380px}.hero-art{transform:none!important}.story-progress{display:none}.story-content{min-height:420px}}
+/* The local display font has naturally tight spacing; keep words distinct. */
+.kaz-site{word-spacing:.025em}
+.kaz-site h1,.kaz-site h2,.kaz-site h3{word-spacing:.08em;letter-spacing:-.034em}
+.kaz-site .hero-content h1{word-spacing:.09em;letter-spacing:-.045em}
+.kaz-site .story-copy h3,.kaz-site .section-intro h2,.kaz-site .features-head h2,.kaz-site .security-copy h2,.kaz-site .faq-section h2,.kaz-site .closing-banner h2{letter-spacing:-.042em}
+.kaz-site .main-balance,.kaz-site .preview-balance strong{letter-spacing:-.036em}
+@media(max-width:760px){.hero-content h1 br:first-child{display:initial}.hero-content h1{font-size:clamp(47px,10.8vw,74px)}}
