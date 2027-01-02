@@ -6,7 +6,11 @@ An interactive, browser-local educational wallet concept for Solana and Ethereum
 
 [Live site](https://kaz-wallet.vercel.app/) · [Try the playground](https://kaz-wallet.vercel.app/wallet) · [Test key lab](https://kaz-wallet.vercel.app/keys)
 
-[![KazWallet original orbital concept artwork](public/kaz-orbit-hero.jpg)](https://kaz-wallet.vercel.app/)
+## Highlight reel
+
+[![KazWallet animated highlight reel: the new orbital homepage, swap storyboard, and fictional portfolio dashboard](https://raw.githubusercontent.com/kazo-ai/kazo-portfolio/84105c6b3f425b20de136b0d873b334148f39bde/docs/reels/kazwallet-highlight.gif)](https://kaz-wallet.vercel.app/)
+
+*10.5-second loop of actual deployed app screens. The swap and portfolio values are fictional examples.* [Open the interactive app ↗](https://kaz-wallet.vercel.app/)
 
 > **Educational use only.** KazWallet is not independently audited or a production wallet. Never use a recovery phrase connected to real funds, and never send assets to a generated test account.
 
